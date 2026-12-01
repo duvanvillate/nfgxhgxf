@@ -2,7 +2,20 @@
 <html lang="es">
 <head>
   <title>ENCENDIENDO UN LED</title>
-    
+  <style>
+    @media screen and (max-width:600px){
+      .imagen img{
+        width:100% !important;
+        max-width:100%;
+        height:auto;
+      }
+      .div_ppal{
+        width:100% !important;
+        max-width:100%;
+        margin:0px auto;
+    }
+    }
+  </style>
 </head>
 <body>
 <div style="width:50%; background-color:#F8FFCC; margin:auto;text-aling:center">
@@ -32,13 +45,13 @@
     <p style="text-align:justify; color:#26354A; font-size:18px; font-family:Comic Sans MS;">
       En este taller encenderemos un LED utilizando una pila 9v, protoboard, resistencia, cables, leds. En esta guía práctica aprenderás el funcionamiento básico de la corriente eléctrica, la protección mediante resistencias y la correcta conexión en protoboard.
     </p>
-<p style="text-align:center;">
+<p class="audio" style="text-align:center;">
       <audio controls>
 <source src="audio introducción.mpeg" type="audio/mpeg">
               </audio>
     </p>
 
-<p style="text-align:center;">
+<p class="imagen" style="text-align:center;">
       <img src="ejemplo.jpeg" alt="Esquema" style="width:400px; border-radius:15px; box-shadow:0 0 10px #EFC86B;">
     </p>
     <br>
@@ -169,7 +182,7 @@
       <p style="text-align:justify; color:#26354A; margin-left:15px; margin-top:10px;">
         <strong>Audio final explicando los resultados:</strong>
       </p>
-           <p style="text-align:center;">
+           <p class="imagen" style="text-align:center;">
         <img src="ejemplo.jpeg" alt="Circuito terminado y encendido" style="width:300px; border-radius:15px; box-shadow:0 0 10px black;"><br>
              </p>
     </details>
